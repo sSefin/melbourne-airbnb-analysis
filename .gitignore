@@ -1,0 +1,16 @@
+# Raw snapshot folders (too big for GitHub)
+2025-09-12/
+2025-12-12/
+2026-03-21/
+2026-06-16/
+2026-09-16/
+
+# Safety net: never commit data files
+*.csv
+*.csv.gz
+*.gz
+*.geojson
+
+# Power BI temp files
+*.pbix.bak
+~$*
